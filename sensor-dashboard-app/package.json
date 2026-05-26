@@ -1,0 +1,28 @@
+{
+  "name": "@beaml1ve/example-sensor-dashboard-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Example external app: creates ts-objects, appends sensor readings, aggregates history — demonstrates @beaml1ve/app-sdk for IoT use cases.",
+  "type": "module",
+  "license": "ISC",
+  "main": "./build/main.js",
+  "scripts": {
+    "clean": "rimraf build *.tsbuildinfo",
+    "prebuild": "npm run clean",
+    "build": "tsc",
+    "start": "node --env-file=.env build/main.js"
+  },
+  "dependencies": {
+    "@beaml1ve/app-sdk": "*",
+    "mqtt": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.8.2",
+    "rimraf": "3.0.2",
+    "typescript": "5.8.3"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  }
+}

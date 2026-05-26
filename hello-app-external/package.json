@@ -1,0 +1,31 @@
+{
+  "name": "@beaml1ve/example-hello-app-external",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Reference skeleton for external apps built on @beaml1ve/app-sdk. Plain Node + TypeScript, no NestJS.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "main": "./build/main.js",
+  "scripts": {
+    "clean": "rimraf build *.tsbuildinfo",
+    "prebuild": "npm run clean",
+    "build": "tsc",
+    "start": "node build/main.js",
+    "test": "echo \"No tests for hello-app-external example\"",
+    "test:e2e": "bash scripts/smoke-test.sh",
+    "verify:tarball": "bash scripts/verify-tarball.sh"
+  },
+  "dependencies": {
+    "@beaml1ve/app-sdk": "*",
+    "mqtt": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.8.2",
+    "rimraf": "3.0.2",
+    "typescript": "5.8.3"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  }
+}

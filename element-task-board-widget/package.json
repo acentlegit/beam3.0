@@ -1,0 +1,35 @@
+{
+  "name": "@beaml1ve/example-element-task-board-widget",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Example Element widget: collaborative kanban board embedded in Matrix rooms via @beaml1ve/widget-sdk.",
+  "type": "module",
+  "license": "ISC",
+  "scripts": {
+    "clean": "rimraf build dist *.tsbuildinfo",
+    "prebuild": "npm run clean",
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview --host 0.0.0.0 --port 4175"
+  },
+  "dependencies": {
+    "@beaml1ve/widget-sdk": "*",
+    "matrix-widget-api": "1.13.1",
+    "mqtt": "^5.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.8.2",
+    "@types/react": "19.0.0",
+    "@types/react-dom": "19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "rimraf": "5.0.5",
+    "typescript": "5.8.3",
+    "vite": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  }
+}
